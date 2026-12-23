@@ -1,0 +1,5 @@
+bin/
+obj/
+tools/
+sbom.json
+.packageguard/
